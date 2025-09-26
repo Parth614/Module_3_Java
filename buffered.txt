@@ -1,0 +1,2 @@
+This is Buffered I/O example.
+It improves performance.

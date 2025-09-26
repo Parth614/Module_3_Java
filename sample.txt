@@ -1,0 +1,4 @@
+Hello Java!
+This file is read using FileInputStream.
+
+javac Code15.java
